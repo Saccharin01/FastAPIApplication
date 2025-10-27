@@ -1,0 +1,34 @@
+# 인텔리제이를 이용해 초기화 시 생성되는 .idea/.gitignore 내용
+# 디폴트 무시된 파일
+/shelf/
+/workspace.xml
+# 에디터 기반 HTTP 클라이언트 요청
+/httpRequests/
+# 환경에 따라 달라지는 Maven 홈 디렉터리
+/mavenHomeManager.xml
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+
+# IntelliJ / PyCharm 설정 제외
+.idea/
+*.iml
+
+# Python 가상환경
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+
+# 환경변수 / OS
+.env
+.DS_Store
+Thumbs.db
+
+# 빌드 아티팩트
+build/
+dist/
+*.egg-info/
